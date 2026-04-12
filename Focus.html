@@ -11,16 +11,11 @@
     <link rel="stylesheet" href="Focus.css" />
   </head>
   <body class="dark-mode">
-    <!-- ====================================================
-       PAGE 1: LANDING PAGE
-  ==================================================== -->
     <div id="landing-page">
       <div class="landing-box">
         <div class="logo-circle">⏱</div>
-
         <h1>Focus<span class="orange">Flow</span></h1>
         <p class="tagline">Study smarter. One session at a time.</p>
-
         <label for="name-input">What's your name?</label>
         <input
           type="text"
@@ -28,16 +23,11 @@
           placeholder="e.g. Aamir"
           maxlength="20"
         />
-
         <button id="go-to-app-btn" onclick="goToApp()">Start Studying →</button>
       </div>
     </div>
 
-    <!-- ====================================================
-       PAGE 2: MAIN APP
-  ==================================================== -->
     <div id="app-page" class="hidden">
-      <!-- TOP BAR -->
       <div class="top-bar">
         <span class="top-bar-title">⏱ FocusFlow</span>
         <span id="welcome-msg">Welcome!</span>
@@ -53,9 +43,7 @@
         </div>
       </div>
 
-      <!-- MAIN CONTENT -->
       <div class="main-content">
-        <!-- ── LEFT SIDE: TIMER ── -->
         <div class="left-side">
           <div id="session-label" class="session-label">🎯 Focus Session</div>
 
@@ -63,26 +51,20 @@
             "The secret of getting ahead is getting started."
           </p>
 
-          <!-- TIMER CARD -->
           <div class="timer-card">
             <div class="progress-bar-track">
               <div id="progress-bar" class="progress-bar-fill"></div>
             </div>
-            <div id="timer-display" class="timer-display">60:00</div>
+            <div id="timer-display" class="timer-display">25:00</div>
             <div class="timer-buttons">
-              <button class="ctrl-btn" onclick="resetTimer()" title="Reset">
-                🔄
-              </button>
+              <button class="ctrl-btn" onclick="resetTimer()">🔄</button>
               <button class="play-btn" id="play-btn" onclick="toggleTimer()">
                 ▶ Start
               </button>
-              <button class="ctrl-btn" onclick="skipSession()" title="Skip">
-                ⏭
-              </button>
+              <button class="ctrl-btn" onclick="skipSession()">⏭</button>
             </div>
           </div>
 
-          <!-- STATS ROW -->
           <div class="stats-row">
             <div class="stat-box">
               <span id="stat-sessions" class="stat-number">0</span>
@@ -98,11 +80,8 @@
             </div>
           </div>
         </div>
-        <!-- end left-side -->
 
-        <!-- ── RIGHT SIDE ── -->
         <div class="right-side">
-          <!-- TASK CARD -->
           <div class="card">
             <div class="card-header">
               <h2>📝 My Tasks</h2>
@@ -123,18 +102,11 @@
             </p>
           </div>
 
-          <!-- ====================================================
-             MUSIC PLAYER CARD
-             4 study sound options, volume slider, play/stop
-        ==================================================== -->
           <div class="card">
             <div class="card-header">
               <h2>🎵 Study Music</h2>
-              <!-- Status dot — shows "Playing" or "Stopped" -->
               <span id="music-status" class="music-status-off">● Stopped</span>
             </div>
-
-            <!-- Four sound type buttons -->
             <div class="sound-buttons">
               <button
                 class="sound-btn"
@@ -144,7 +116,6 @@
                 <span class="sound-icon">🎹</span>
                 <span class="sound-name">Lofi Beats</span>
               </button>
-
               <button
                 class="sound-btn"
                 id="btn-rain"
@@ -153,7 +124,6 @@
                 <span class="sound-icon">🌧️</span>
                 <span class="sound-name">Rain</span>
               </button>
-
               <button
                 class="sound-btn"
                 id="btn-whitenoise"
@@ -162,7 +132,6 @@
                 <span class="sound-icon">🌊</span>
                 <span class="sound-name">White Noise</span>
               </button>
-
               <button
                 class="sound-btn"
                 id="btn-forest"
@@ -172,8 +141,6 @@
                 <span class="sound-name">Forest</span>
               </button>
             </div>
-
-            <!-- Volume slider: 0 = silent, 100 = full volume -->
             <div class="volume-row">
               <span>🔈</span>
               <input
@@ -186,8 +153,6 @@
               />
               <span>🔊</span>
             </div>
-
-            <!-- Play and Stop buttons -->
             <div class="music-controls">
               <button class="music-play-btn" onclick="playMusic()">
                 ▶ Play
@@ -197,9 +162,7 @@
               </button>
             </div>
           </div>
-          <!-- end music card -->
 
-          <!-- TIMER MODE CARD -->
           <div class="card">
             <h2 style="margin-bottom: 14px">⚙️ Timer Mode</h2>
             <div class="mode-buttons">
@@ -215,11 +178,8 @@
             </div>
           </div>
         </div>
-        <!-- end right-side -->
       </div>
-      <!-- end main-content -->
     </div>
-    <!-- end app-page -->
 
     <script src="Focus.js"></script>
   </body>

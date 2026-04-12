@@ -1,34 +1,29 @@
-
-
-/* ── COLOUR VARIABLES ── */
 .dark-mode {
-  --bg-color: #0f172a;
-  --card-color: #1e293b;
+  --bg-color:     #0f172a;
+  --card-color:   #1e293b;
   --border-color: #334155;
-  --text-main: #f1f5f9;
-  --text-soft: #94a3b8;
-  --orange: #f97316;
-  --cyan: #22d3ee;
-  --accent: #f97316;
+  --text-main:    #f1f5f9;
+  --text-soft:    #94a3b8;
+  --orange:       #f97316;
+  --cyan:         #22d3ee;
+  --accent:       #f97316;
 }
 
 .light-mode {
-  --bg-color: #f8fafc;
-  --card-color: #ffffff;
+  --bg-color:     #f8fafc;
+  --card-color:   #ffffff;
   --border-color: #e2e8f0;
-  --text-main: #1e293b;
-  --text-soft: #64748b;
-  --orange: #ea6c00;
-  --cyan: #0891b2;
-  --accent: #ea6c00;
+  --text-main:    #1e293b;
+  --text-soft:    #64748b;
+  --orange:       #ea6c00;
+  --cyan:         #0891b2;
+  --accent:       #ea6c00;
 }
 
-/* Break mode changes accent to cyan */
 .break-mode {
   --accent: var(--cyan);
 }
 
-/* ── RESET & BASE ── */
 * {
   margin: 0;
   padding: 0;
@@ -36,25 +31,16 @@
 }
 
 body {
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   background-color: var(--bg-color);
   color: var(--text-main);
   min-height: 100vh;
-  transition:
-    background-color 0.3s,
-    color 0.3s;
+  transition: background-color 0.3s, color 0.3s;
 }
 
-.hidden {
-  display: none;
-}
-.orange {
-  color: var(--orange);
-}
+.hidden { display: none; }
+.orange { color: var(--orange); }
 
-/* ====================================================
-   LANDING PAGE
-==================================================== */
 #landing-page {
   display: flex;
   justify-content: center;
@@ -112,7 +98,7 @@ input[type="text"] {
   border: 1px solid var(--border-color);
   border-radius: 10px;
   color: var(--text-main);
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 1rem;
   outline: none;
   transition: border-color 0.2s;
@@ -132,13 +118,11 @@ input[type="text"]::placeholder {
   color: white;
   border: none;
   border-radius: 10px;
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
-  transition:
-    opacity 0.2s,
-    transform 0.2s;
+  transition: opacity 0.2s, transform 0.2s;
 }
 
 #go-to-app-btn:hover {
@@ -146,9 +130,6 @@ input[type="text"]::placeholder {
   transform: translateY(-2px);
 }
 
-/* ====================================================
-   TOP BAR
-==================================================== */
 .top-bar {
   display: flex;
   align-items: center;
@@ -185,18 +166,13 @@ input[type="text"]::placeholder {
   background: var(--bg-color);
   font-size: 1.1rem;
   cursor: pointer;
-  transition:
-    border-color 0.2s,
-    background 0.2s;
+  transition: border-color 0.2s;
 }
 
 .icon-btn:hover {
   border-color: var(--accent);
 }
 
-/* ====================================================
-   MAIN CONTENT LAYOUT
-==================================================== */
 .main-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -219,9 +195,6 @@ input[type="text"]::placeholder {
   gap: 20px;
 }
 
-/* ====================================================
-   TIMER SECTION
-==================================================== */
 .session-label {
   background: var(--card-color);
   border: 1px solid var(--border-color);
@@ -268,9 +241,7 @@ input[type="text"]::placeholder {
   width: 100%;
   background: var(--accent);
   border-radius: 99px;
-  transition:
-    width 1s linear,
-    background 0.3s;
+  transition: width 1s linear, background 0.3s;
 }
 
 .timer-display {
@@ -307,14 +278,11 @@ input[type="text"]::placeholder {
   color: white;
   border: none;
   border-radius: 99px;
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
-  transition:
-    opacity 0.2s,
-    transform 0.2s,
-    background 0.3s;
+  transition: opacity 0.2s, transform 0.2s, background 0.3s;
 }
 
 .play-btn:hover {
@@ -322,9 +290,6 @@ input[type="text"]::placeholder {
   transform: scale(1.04);
 }
 
-/* ====================================================
-   STATS ROW
-==================================================== */
 .stats-row {
   display: flex;
   gap: 12px;
@@ -357,9 +322,6 @@ input[type="text"]::placeholder {
   letter-spacing: 0.05em;
 }
 
-/* ====================================================
-   CARD (shared style for all right-side cards)
-==================================================== */
 .card {
   background: var(--card-color);
   border: 1px solid var(--border-color);
@@ -384,9 +346,6 @@ input[type="text"]::placeholder {
   color: var(--text-soft);
 }
 
-/* ====================================================
-   TASK LIST
-==================================================== */
 .task-input-row {
   display: flex;
   gap: 10px;
@@ -407,9 +366,7 @@ input[type="text"]::placeholder {
   border-radius: 10px;
   font-size: 1.4rem;
   cursor: pointer;
-  transition:
-    opacity 0.2s,
-    background 0.3s;
+  transition: opacity 0.2s, background 0.3s;
 }
 
 .add-btn:hover {
@@ -425,13 +382,8 @@ input[type="text"]::placeholder {
   overflow-y: auto;
 }
 
-#task-list::-webkit-scrollbar {
-  width: 4px;
-}
-#task-list::-webkit-scrollbar-thumb {
-  background: var(--border-color);
-  border-radius: 4px;
-}
+#task-list::-webkit-scrollbar { width: 4px; }
+#task-list::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 4px; }
 
 .task-item {
   display: flex;
@@ -443,13 +395,8 @@ input[type="text"]::placeholder {
   border-radius: 10px;
 }
 
-.task-item.done {
-  opacity: 0.5;
-}
-.task-item.done .task-text {
-  text-decoration: line-through;
-  color: var(--text-soft);
-}
+.task-item.done { opacity: 0.5; }
+.task-item.done .task-text { text-decoration: line-through; color: var(--text-soft); }
 
 .task-checkbox {
   width: 22px;
@@ -463,9 +410,7 @@ input[type="text"]::placeholder {
   justify-content: center;
   font-size: 0.75rem;
   flex-shrink: 0;
-  transition:
-    background 0.2s,
-    border-color 0.2s;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .task-checkbox.checked {
@@ -474,10 +419,7 @@ input[type="text"]::placeholder {
   color: white;
 }
 
-.task-text {
-  flex: 1;
-  font-size: 0.9rem;
-}
+.task-text { flex: 1; font-size: 0.9rem; }
 
 .task-delete-btn {
   background: none;
@@ -487,9 +429,7 @@ input[type="text"]::placeholder {
   cursor: pointer;
   padding: 2px 6px;
   border-radius: 6px;
-  transition:
-    color 0.2s,
-    background 0.2s;
+  transition: color 0.2s, background 0.2s;
 }
 
 .task-delete-btn:hover {
@@ -505,24 +445,18 @@ input[type="text"]::placeholder {
   font-style: italic;
 }
 
-/* ====================================================
-   MUSIC PLAYER  ← NEW STYLES
-==================================================== */
-
-/* "● Playing" / "● Stopped" status text */
 .music-status-on {
   font-size: 0.78rem;
   font-weight: 600;
-  color: #22c55e; /* green = playing */
+  color: #22c55e;
 }
 
 .music-status-off {
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--text-soft); /* grey = stopped */
+  color: var(--text-soft);
 }
 
-/* Grid of 4 sound buttons (2 per row) */
 .sound-buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -530,7 +464,6 @@ input[type="text"]::placeholder {
   margin-bottom: 16px;
 }
 
-/* Each individual sound button */
 .sound-btn {
   display: flex;
   flex-direction: column;
@@ -541,26 +474,20 @@ input[type="text"]::placeholder {
   border: 2px solid var(--border-color);
   border-radius: 14px;
   cursor: pointer;
-  transition:
-    border-color 0.2s,
-    background 0.2s,
-    transform 0.15s;
+  transition: border-color 0.2s, background 0.2s, transform 0.15s;
 }
 
 .sound-btn:hover {
   border-color: var(--accent);
-  transform: translateY(-2px); /* slight lift on hover */
+  transform: translateY(-2px);
 }
 
-/* When a sound is selected, highlight it */
 .sound-btn.selected {
   border-color: var(--accent);
   background: rgba(249, 115, 22, 0.12);
 }
 
-.sound-icon {
-  font-size: 1.6rem;
-}
+.sound-icon { font-size: 1.6rem; }
 
 .sound-name {
   font-size: 0.75rem;
@@ -568,7 +495,6 @@ input[type="text"]::placeholder {
   color: var(--text-main);
 }
 
-/* Volume slider row */
 .volume-row {
   display: flex;
   align-items: center;
@@ -577,42 +503,36 @@ input[type="text"]::placeholder {
   font-size: 1rem;
 }
 
-/* The range slider */
 input[type="range"] {
   flex: 1;
   height: 4px;
   border-radius: 99px;
   outline: none;
   cursor: pointer;
-  accent-color: var(--accent); /* colour of the slider thumb and track */
+  accent-color: var(--accent);
 }
 
-/* Play and Stop buttons side by side */
 .music-controls {
   display: flex;
   gap: 10px;
 }
 
-/* Green Play button */
 .music-play-btn {
   flex: 1;
   padding: 11px;
-  background: #22c55e; /* green */
+  background: #22c55e;
   color: white;
   border: none;
   border-radius: 10px;
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
   transition: opacity 0.2s;
 }
 
-.music-play-btn:hover {
-  opacity: 0.85;
-}
+.music-play-btn:hover { opacity: 0.85; }
 
-/* Red Stop button */
 .music-stop-btn {
   flex: 1;
   padding: 11px;
@@ -620,13 +540,11 @@ input[type="range"] {
   color: var(--text-soft);
   border: 1px solid var(--border-color);
   border-radius: 10px;
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
-  transition:
-    border-color 0.2s,
-    color 0.2s;
+  transition: border-color 0.2s, color 0.2s;
 }
 
 .music-stop-btn:hover {
@@ -634,9 +552,6 @@ input[type="range"] {
   color: #ef4444;
 }
 
-/* ====================================================
-   TIMER MODE BUTTONS
-==================================================== */
 .mode-buttons {
   display: flex;
   gap: 10px;
@@ -649,16 +564,13 @@ input[type="range"] {
   border: 1px solid var(--border-color);
   border-radius: 12px;
   color: var(--text-soft);
-  font-family: "Poppins", sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
   text-align: center;
   line-height: 1.5;
-  transition:
-    border-color 0.2s,
-    color 0.2s,
-    background 0.2s;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
 }
 
 .mode-btn small {
@@ -667,10 +579,7 @@ input[type="range"] {
   font-size: 0.72rem;
 }
 
-.mode-btn:hover {
-  border-color: var(--accent);
-  color: var(--text-main);
-}
+.mode-btn:hover { border-color: var(--accent); color: var(--text-main); }
 
 .mode-btn.active {
   border-color: var(--accent);
@@ -678,39 +587,16 @@ input[type="range"] {
   color: var(--accent);
 }
 
-.mode-btn.active small {
-  color: var(--accent);
-}
+.mode-btn.active small { color: var(--accent); }
 
-/* ====================================================
-   RESPONSIVE (phones)
-==================================================== */
 @media (max-width: 700px) {
   .main-content {
     grid-template-columns: 1fr;
     padding: 16px;
     gap: 16px;
   }
-
-  .timer-display {
-    font-size: 3.5rem;
-  }
-
-  #app-page {
-    height: 100vh;
-    overflow-y: auto;
-  }
-
-  .top-bar {
-    padding: 12px 16px;
-  }
-
-  #welcome-msg {
-    display: none;
-  }
-
-  /* On mobile, make the sound buttons 2-column still (they look fine) */
-  .sound-buttons {
-    grid-template-columns: 1fr 1fr;
-  }
+  .timer-display { font-size: 3.5rem; }
+  #app-page { height: 100vh; overflow-y: auto; }
+  .top-bar { padding: 12px 16px; }
+  #welcome-msg { display: none; }
 }
